@@ -43,4 +43,5 @@ MaxClockCycle=3
 
 ## Credits
 
-Course project for ECE 527 (High Performance Digital Systems), Portland State University, Fall 2026, by Thanusha Pappula.
+Course project for ECE 527 (High Performance Digital Systems), Portland State University, Fall 2026, by Thanusha Pappula and one project partner.
+We used an AI tool to help write the code.
