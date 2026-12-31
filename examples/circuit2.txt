@@ -1,0 +1,11 @@
+// Circuit 2: a ring of 4 nodes, all 3 registers on one edge
+TotalNodes=4
+
+NodeDelays=1,1,1,1
+
+Edge12=0
+Edge23=0
+Edge34=0
+Edge41=3
+
+MaxClockCycle=4

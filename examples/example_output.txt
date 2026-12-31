@@ -1,0 +1,15 @@
+// Retimed circuit (clock period minimization)
+// Original clock period = 3, new clock period = 2
+// Retiming vector r = <0, 1, 0, 0>
+
+TotalNodes=4
+
+NodeDelays=1,1,2,2
+
+Edge13=1
+Edge14=2
+Edge21=0
+Edge32=1
+Edge42=1
+
+ClockPeriod=2

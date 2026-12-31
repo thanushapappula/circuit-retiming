@@ -1,0 +1,13 @@
+// Circuit 3: 5 nodes, two loops that share node 1
+TotalNodes=5
+
+NodeDelays=2,1,2,1,1
+
+Edge12=0
+Edge23=0
+Edge34=2
+Edge41=0
+Edge25=1
+Edge51=0
+
+MaxClockCycle=10
